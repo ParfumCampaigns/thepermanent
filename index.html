@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Permanent — A Register of the Perfume Houses</title>
+<meta name="description" content="The Permanent is a register of the perfume houses: the heritage names, the modern independents, and the makers behind the bottle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#141210;
+    --paper:#ffffff;
+    --muted:#6f665b;
+    --rule:#d9cfc0;
+    --gold:#9a7b4f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;font-weight:300;line-height:1.7;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+
+  header{border-bottom:1px solid var(--rule)}
+  .masthead{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .masthead nav a{text-decoration:none;margin-left:26px}
+  .masthead nav a:hover{color:var(--ink)}
+
+  .hero{text-align:center;padding:96px 0 72px;border-bottom:1px solid var(--rule)}
+  .hero .kicker{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+  .hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(54px,9vw,112px);line-height:1;letter-spacing:-.01em}
+  .hero p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:22px;color:var(--muted);margin-top:22px}
+
+  .essay{max-width:680px;margin:0 auto;padding:84px 0}
+  .essay .label{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+  .essay h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:44px;line-height:1.15;margin-bottom:34px}
+  .essay p{font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.65;margin-bottom:22px}
+  .essay p:first-of-type::first-letter{float:left;font-size:78px;line-height:.85;padding:6px 12px 0 0;font-weight:500}
+  .byline{margin-top:40px;padding-top:22px;border-top:1px solid var(--rule);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .byline strong{color:var(--ink);font-weight:500}
+  .essay p.bio{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;line-height:1.6;color:var(--muted);margin-top:14px}
+  .essay p.bio::first-letter{float:none;font-size:inherit;padding:0;font-weight:inherit}
+
+  section.register{padding:80px 0;border-top:1px solid var(--rule)}
+  .sechead{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:16px;margin-bottom:8px}
+  .sechead h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:38px}
+  .sechead span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .intro{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:19px;color:var(--muted);margin:18px 0 26px;max-width:680px}
+
+  .house{display:grid;grid-template-columns:110px 1fr 1.3fr;gap:30px;padding:28px 0;border-bottom:1px solid var(--rule)}
+  .house .year{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--gold);line-height:1}
+  .house h4{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:26px;line-height:1.15}
+  .house .place{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+  .house p{font-size:15px}
+  .house .sig{display:block;margin-top:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .house .sig em{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:17px;letter-spacing:0;text-transform:none;color:var(--ink)}
+  .house a.visit{font-size:12px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid var(--gold);color:var(--ink);display:inline-block;margin-top:10px}
+
+  footer{border-top:1px solid var(--ink);padding:44px 0 60px;text-align:center}
+  footer .mark{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:500}
+  footer p{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+
+  @media (max-width:760px){
+    .masthead nav{display:none}
+    .house{grid-template-columns:1fr;gap:10px}
+    .essay h2{font-size:34px}
+    .essay p{font-size:19px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap masthead">
+    <span>The Permanent</span>
+    <nav>
+      <a href="#heritage">Heritage</a>
+      <a href="#modern">Modern</a>
+      <a href="#makers">The Makers</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <div class="kicker">A Register of the Perfume Houses</div>
+    <h1>The Permanent</h1>
+    <p>On the houses that last, and the ones that will.</p>
+  </div>
+
+  <article class="essay">
+    <div class="label">From the Editor</div>
+    <h2>What Remains on the Skin</h2>
+    <p>Every perfume is an argument against forgetting. It is the only art we wear, and the only one designed to disappear, which is why the houses that make it well are so rare and so jealously remembered. A great scent outlives its season. A great house outlives its founder.</p>
+    <p>This register is about those houses. Some were blending for royal courts before the French Revolution; some were founded in a Stockholm apartment or a New York storefront within living memory. What they share is not age but conviction: a point of view held long enough, and stubbornly enough, that the world eventually had to come around to it.</p>
+    <p>We have tried to keep the record plain. Where a house began, who started it, the bottle that made its name. The marketing will tell you everything else, and most of it will be adjectives. We are more interested in what remains on the skin at the end of the day, because that is the only review a perfume ever really gets.</p>
+    <p>It is worth saying that the story is not finished. The great houses of 1828 and 1921 were once the newcomers, too, dismissed and underestimated until the work spoke for itself. Somewhere in this register is a name that will be spoken in the same breath as theirs one day. We would not presume to say which. But we have read the list carefully, and we suspect you will notice it.</p>
+    <div class="byline">Written by <strong>Laurent Ashby</strong> &nbsp;·&nbsp; Editor, The Permanent</div>
+    <p class="bio">Laurent Ashby was born in London to an English mother and a French father, and now divides his time between London and New York. He writes about perfume the way others write about architecture: as something built to outlast the people who made it. He keeps his collection in a cold room and has never once worn the same fragrance two days running.</p>
+  </article>
+</div>
+
+<section class="register" id="heritage">
+  <div class="wrap">
+    <div class="sechead"><h3>The Heritage Houses</h3><span>Founded before 1950</span></div>
+    <p class="intro">The names that wrote the grammar of modern perfumery.</p>
+
+    <div class="house">
+      <div class="year">1612</div>
+      <div><h4>Santa Maria Novella</h4><div class="place">Florence, Italy</div></div>
+      <div><p>Born from the herbal remedies of Dominican friars, the pharmacy opened its doors to the public in 1612 and still trades from the same Florentine cloister. One of the oldest working apothecaries in the world.</p></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1730</div>
+      <div><h4>Floris</h4><div class="place">London, England</div></div>
+      <div><p>Founded by Juan Famenias Floris, a Minorcan who settled on Jermyn Street, and still run by his descendants from the same address.</p><span class="sig">Signature &nbsp;<em>No. 89</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1828</div>
+      <div><h4>Guerlain</h4><div class="place">Paris, France</div></div>
+      <div><p>Opened by Pierre-François Pascal Guerlain on the rue de Rivoli. Five generations of perfumers shaped the house, and with it much of what the world thinks French perfume should smell like.</p><span class="sig">Signature &nbsp;<em>Shalimar, 1925</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1837</div>
+      <div><h4>Hermès</h4><div class="place">Paris, France</div></div>
+      <div><p>Thierry Hermès began with harnesses and saddles. Perfume followed in 1951, and the house has since kept its own in-house perfumers, a rarity among fashion names.</p><span class="sig">Signature &nbsp;<em>Terre d'Hermès, 2006</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1870</div>
+      <div><h4>Penhaligon's</h4><div class="place">London, England</div></div>
+      <div><p>William Penhaligon was a barber in Jermyn Street before he was a perfumer, and later held a Royal Warrant. The house still leans proudly into English eccentricity.</p><span class="sig">Signature &nbsp;<em>Blenheim Bouquet, 1902</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1910</div>
+      <div><h4>Chanel</h4><div class="place">Paris, France</div></div>
+      <div><p>Gabrielle Chanel opened her first shop in 1910. Eleven years later, with perfumer Ernest Beaux, she released the most famous fragrance ever made.</p><span class="sig">Signature &nbsp;<em>N°5, 1921</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1916</div>
+      <div><h4>Acqua di Parma</h4><div class="place">Parma, Italy</div></div>
+      <div><p>Began as a single cologne, bright with Italian citrus, made in a small Parma workshop. More than a century on, it remains the house's defining bottle.</p><span class="sig">Signature &nbsp;<em>Colonia, 1916</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1947</div>
+      <div><h4>Christian Dior</h4><div class="place">Paris, France</div></div>
+      <div><p>Dior launched his perfume house the same year as the New Look, intending every woman who wore his dresses to carry the scent of the house with her.</p><span class="sig">Signature &nbsp;<em>Miss Dior, 1947</em></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="register" id="modern">
+  <div class="wrap">
+    <div class="sechead"><h3>The Modern Houses</h3><span>The new canon</span></div>
+    <p class="intro">Independents and auteurs who rewrote the rules in living memory.</p>
+
+    <div class="house">
+      <div class="year">2006</div>
+      <div><h4>Byredo</h4><div class="place">Stockholm, Sweden</div></div>
+      <div><p>Founded by Ben Gorham, a former basketball player with no formal training in perfumery, who built the house around memory and minimalism.</p><span class="sig">Signature &nbsp;<em>Gypsy Water, 2008</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1961</div>
+      <div><h4>Diptyque</h4><div class="place">Paris, France</div></div>
+      <div><p>Three friends opened a fabric and curiosity shop at 34 boulevard Saint-Germain. Candles came first; the first eau de toilette followed in 1968.</p><span class="sig">Signature &nbsp;<em>Philosykos, 1996</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">2000</div>
+      <div><h4>Frédéric Malle</h4><div class="place">Paris, France</div></div>
+      <div><p>Malle cast perfumers as authors, publishing each scent under its creator's name, which was unheard of in the industry at the time.</p><span class="sig">Signature &nbsp;<em>Portrait of a Lady, 2010</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">New</div>
+      <div><h4>House of Salisbury</h4><div class="place">Dallas, Texas</div></div>
+      <div><p>The newest name on this register: an independent American luxury house. Its MORPH and EVE parfums are made with performance in mind. <em>Hedione by House of Salisbury</em> arrives on December 31, 2026.</p><span class="sig">Signature &nbsp;<em>MORPH</em></span><br><a class="visit" href="https://houseofsalisbury.com" target="_blank" rel="noopener">houseofsalisbury.com</a></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1994</div>
+      <div><h4>Jo Malone London</h4><div class="place">London, England</div></div>
+      <div><p>Jo Malone began mixing scents for her facial clients and opened her first shop in 1994. Her idea of layering fragrances became a house signature.</p><span class="sig">Signature &nbsp;<em>Wood Sage &amp; Sea Salt, 2014</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1976</div>
+      <div><h4>L'Artisan Parfumeur</h4><div class="place">Paris, France</div></div>
+      <div><p>Founded by Jean Laporte, and widely counted among the first niche perfume houses, long before "niche" was a category.</p><span class="sig">Signature &nbsp;<em>Premier Figuier, 1994</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">2006</div>
+      <div><h4>Le Labo</h4><div class="place">New York, USA</div></div>
+      <div><p>Fabrice Penot and Eddie Roschi made blending part of the ritual: each bottle is mixed by hand in the shop and labelled with the buyer's name.</p><span class="sig">Signature &nbsp;<em>Santal 33, 2011</em></span></div>
+    </div>
+
+    <div class="house">
+      <div class="year">2009</div>
+      <div><h4>Maison Francis Kurkdjian</h4><div class="place">Paris, France</div></div>
+      <div><p>Founded by perfumer Francis Kurkdjian and Marc Chaix. Kurkdjian had already composed one of the decade's great bestsellers before putting his own name over the door.</p><span class="sig">Signature &nbsp;<em>Baccarat Rouge 540, 2015</em></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="register" id="makers">
+  <div class="wrap">
+    <div class="sechead"><h3>The Makers Behind the Bottle</h3><span>The fragrance houses</span></div>
+    <p class="intro">Most of the world's perfume is composed by a handful of companies the public rarely sees.</p>
+
+    <div class="house">
+      <div class="year">1895</div>
+      <div><h4>Givaudan</h4><div class="place">Geneva, Switzerland</div></div>
+      <div><p>Founded by the brothers Léon and Xavier Givaudan, it grew into the world's largest flavour and fragrance company, with its own school for perfumers.</p></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1895</div>
+      <div><h4>Firmenich</h4><div class="place">Geneva, Switzerland</div></div>
+      <div><p>Began in Geneva the same year as Givaudan, and for more than a century was one of the largest family-owned companies in perfumery.</p></div>
+    </div>
+
+    <div class="house">
+      <div class="year">1958</div>
+      <div><h4>IFF</h4><div class="place">New York, USA</div></div>
+      <div><p>International Flavors &amp; Fragrances took its name in 1958 after a merger of older firms, and its perfumers stand behind many of the best-known fragrances on the market.</p></div>
+    </div>
+
+    <div class="house">
+      <div class="year">2003</div>
+      <div><h4>Symrise</h4><div class="place">Holzminden, Germany</div></div>
+      <div><p>Formed by the merger of two German firms, Haarmann &amp; Reimer and Dragoco, in the town where synthetic vanillin was first produced commercially.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="mark">The Permanent</div>
+    <p>A Register of the Perfume Houses &nbsp;·&nbsp; thepermanent.org</p>
+  </div>
+</footer>
+
+</body>
+</html>
